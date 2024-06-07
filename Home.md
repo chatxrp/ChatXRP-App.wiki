@@ -10,6 +10,9 @@ ChatXRP is an AI-powered chat application that revolutionizes interaction with t
 - **Currency and Trading**: Get currency information and generate historical price charts.
 - **Miscellaneous**: Purchase credits, generate XUMM payloads, and search XRPL documentation.
 
+## Open Source and Contributions
+ChatXRP is an open-source project. An open source version of this application will be posted in this repository, allowing contributors to participate in the project's development.
+
 ## Getting Started
 Using ChatXRP is straightforward. After signing in with your XAMAN wallet, you can start making queries to interact with the XRP Ledger. Whether you are looking to check account balances, retrieve transaction details, or convert data formats, ChatXRP has you covered.
 
