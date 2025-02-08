@@ -18,7 +18,7 @@ ChatXRP (CE) is an open sourced version of the ChatXRP platform that is built as
 
 ## Getting Started
 
-To dive into developing for ChatXRP, make sure to check out the [Quick Start Guide](./quick_start) available in the repository. The guide will walk you through:
+To dive into developing for ChatXRP, make sure to check out the [Quick Start Guide](./Quick-Start-Guide) available in the repository. The guide will walk you through:
 
 1. **Setting Up Your Environment:**  
    Learn how to clone the repository, install dependencies, and set up your local development environment.
