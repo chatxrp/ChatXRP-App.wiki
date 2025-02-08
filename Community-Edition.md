@@ -1,4 +1,4 @@
-# Open Sourced ChatXRP Community Edition
+# Open Sourced
 
 ChatXRP (CE) is an open sourced version of the ChatXRP platform that is built as a community edition. It’s designed to empower developers and enthusiasts alike to extend its functionality by building, testing, and submitting plugins. This collaborative approach not only fosters innovation but also helps improve the platform over time.
 
